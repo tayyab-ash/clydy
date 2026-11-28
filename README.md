@@ -34,7 +34,7 @@ Clydy is a little mascot that lives on your MacBook Touch Bar and shows what Cla
 - **Tap** the mascot to jump back to your Claude session.
 - **Hold** the mascot to see more: the model, how much context is used, and your usage limits.
 
-<img width="1085" height="30" alt="Touch Bar Shot 2026-11-20 at 5 14 20 PM" src="https://github.com/user-attachments/assets/3831dce5-7ea0-47c0-8e76-859f89dd1ff4" />
+<img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 53 47 PM" src="https://github.com/user-attachments/assets/12853d53-8134-43b5-bc79-fb291e960e8b" />
 
 ## Follows you between apps
 
