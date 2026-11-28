@@ -11,22 +11,19 @@ Clydy is a little mascot that lives on your MacBook Touch Bar and shows what Cla
 ## What it shows
 
 #### Ready
-<img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 52 08 PM" src="https://github.com/user-attachments/assets/946397c2-c466-478a-accf-7471d80bd7d6" />
+https://github.com/user-attachments/assets/76ac339d-1f20-45de-a229-5f29757224a1
 
 #### Building
-<img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 51 47 PM" src="https://github.com/user-attachments/assets/7ee7a7d5-3d4c-4914-9a89-cc7b677bba4d" />
+https://github.com/user-attachments/assets/d5b435d1-9f48-42dc-8498-9f0e4c1131e1
 
 #### Needs you
-<img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 51 30 PM" src="https://github.com/user-attachments/assets/bbe64a54-73d6-45f9-8c3d-14467e436373" />
-
+https://github.com/user-attachments/assets/eb28c555-68b8-42d1-9719-c8d82ec90e8d
 
 #### Done
-<img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 50 27 PM" src="https://github.com/user-attachments/assets/c93f195d-298c-4313-9cc4-eb224c2ab904" />
-<img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 50 30 PM" src="https://github.com/user-attachments/assets/33077488-6dbc-47ec-8a92-9f898304fb3f" />
+https://github.com/user-attachments/assets/210572da-9e48-47f3-94ae-c402629040fb
 
 #### Sleeping
-<img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 47 54 PM" src="https://github.com/user-attachments/assets/b7e7f1ff-1ae7-4a6d-bcd3-6b69195f5a4b" /><img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 49 35 PM" src="https://github.com/user-attachments/assets/fb5c0781-ec56-418c-9270-34f838633418" />
-
+https://github.com/user-attachments/assets/fa62ca82-11bf-459b-a50e-98a353616a30
 
 
 ## Tap and hold
@@ -34,7 +31,7 @@ Clydy is a little mascot that lives on your MacBook Touch Bar and shows what Cla
 - **Tap** the mascot to jump back to your Claude session.
 - **Hold** the mascot to see more: the model, how much context is used, and your usage limits.
 
-<img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 56 30 PM" src="https://github.com/user-attachments/assets/8cfee598-95d5-4030-958a-1bf7a98463fa" />
+https://github.com/user-attachments/assets/a516bbf0-8e57-4283-910b-113100f47886
 
 ## Follows you between apps
 
