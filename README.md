@@ -11,16 +11,23 @@ Clydy is a little mascot that lives on your MacBook Touch Bar and shows what Cla
 ## What it shows
 
 #### Ready
-<img width="1085" height="30" alt="Touch Bar Shot 2026-11-20 at 5 11 59 PM" src="https://github.com/user-attachments/assets/058f16f5-76c1-4f45-9292-b77e7c42cda8" />
+<img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 52 08 PM" src="https://github.com/user-attachments/assets/946397c2-c466-478a-accf-7471d80bd7d6" />
 
 #### Building
-<img width="1085" height="30" alt="Touch Bar Shot 2026-11-20 at 5 12 16 PM" src="https://github.com/user-attachments/assets/f3cc5c26-6fd3-4e77-859f-e0691de239e5" />
+<img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 51 47 PM" src="https://github.com/user-attachments/assets/7ee7a7d5-3d4c-4914-9a89-cc7b677bba4d" />
 
 #### Needs you
-<img width="1085" height="30" alt="Touch Bar Shot 2026-11-20 at 5 14 10 PM" src="https://github.com/user-attachments/assets/0b59dc49-53f1-4e6f-96f6-c5e7075de15d" />
+<img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 51 30 PM" src="https://github.com/user-attachments/assets/bbe64a54-73d6-45f9-8c3d-14467e436373" />
+
 
 #### Done
-<img width="1085" height="30" alt="Touch Bar Shot 2026-11-20 at 5 12 22 PM" src="https://github.com/user-attachments/assets/a2861c89-4eed-4410-bb4d-6cda91e292b5" /><img width="1085" height="30" alt="Touch Bar Shot 2026-11-20 at 5 12 19 PM" src="https://github.com/user-attachments/assets/7c75d239-2dea-45ea-bd3e-bbdf167442d4" />
+<img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 50 27 PM" src="https://github.com/user-attachments/assets/c93f195d-298c-4313-9cc4-eb224c2ab904" />
+<img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 50 30 PM" src="https://github.com/user-attachments/assets/33077488-6dbc-47ec-8a92-9f898304fb3f" />
+
+#### Sleeping
+<img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 47 54 PM" src="https://github.com/user-attachments/assets/b7e7f1ff-1ae7-4a6d-bcd3-6b69195f5a4b" /><img width="1004" height="30" alt="Touch Bar Shot 2026-11-28 at 8 49 35 PM" src="https://github.com/user-attachments/assets/fb5c0781-ec56-418c-9270-34f838633418" />
+
+
 
 ## Tap and hold
 
@@ -77,7 +84,7 @@ You only need to install once. After that:
 - **Preview an animation:** menu bar icon → Preview animation
 - **Stop it:** menu bar icon → Quit Clydy
 
-<img width="307" height="233" alt="image" src="https://github.com/user-attachments/assets/55aa0922-937b-41c1-bb30-450b2f58749b" />
+<img width="335" height="277" alt="Screenshot 2026-11-28 at 8 39 16 PM" src="https://github.com/user-attachments/assets/a9299b88-e637-4f07-adea-87e38406df73" />
 
 ## Uninstall
 ```bash
