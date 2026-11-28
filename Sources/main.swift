@@ -76,6 +76,12 @@ final class StatusModel {
         tick()
     }
 
+    /// Idle, but fast-forwarded past the doze-off threshold so the preview shows the mascot asleep.
+    func startSleepPreview() {
+        startPreview(.idle)
+        animStart = CACurrentMediaTime() - (sleepAfter + 2)
+    }
+
     private func setMood(_ m: Mood) {
         guard m != mood else { return }
         mood = m
@@ -584,10 +590,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSTouchBarDelegate, NS
         notify.state = notifyOnWaiting ? .on : .off
         menu.addItem(.separator())
         let previewMenu = NSMenu()
-        for (title, m) in [("Idle", Mood.idle), ("Building", .working), ("Needs you", .waiting), ("Done + flag", .done)] {
+        for (title, id) in [("Idle", "idle"), ("Sleeping", "sleeping"), ("Building", "working"), ("Needs you", "waiting"), ("Done + flag", "done")] {
             let it = previewMenu.addItem(withTitle: title, action: #selector(preview(_:)), keyEquivalent: "")
             it.target = self
-            it.representedObject = m.rawValue
+            it.representedObject = id
         }
         let p = menu.addItem(withTitle: "Preview animation", action: nil, keyEquivalent: "")
         menu.setSubmenu(previewMenu, for: p)
@@ -615,9 +621,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSTouchBarDelegate, NS
     }
 
     @objc private func preview(_ sender: NSMenuItem) {
-        guard let raw = sender.representedObject as? String, let m = Mood(rawValue: raw) else { return }
+        guard let raw = sender.representedObject as? String else { return }
         showBar()
-        model.startPreview(m)
+        if raw == "sleeping" { model.startSleepPreview() }
+        else if let m = Mood(rawValue: raw) { model.startPreview(m) }
     }
 
     private static func menuIcon() -> NSImage {
